@@ -1,10 +1,10 @@
 import crypto from 'crypto';
 import express, { type CookieOptions, type Request, type Response, type Router as ExpressRouter } from 'express';
-import supabase from '../../utils/supabase.js';
-import { sendOtpEmail } from '../../utils/mailer.js';
-import { signAccessToken, signRefreshToken, verifyToken } from '../../utils/jwt.js';
-import { getErrorMessage } from '../../utils/error.js';
-import type { AuthUser, UserRow } from '../../types/models.js';
+import supabase from '../../utils/supabase.ts';
+import { sendOtpEmail } from '../../utils/mailer.ts';
+import { signAccessToken, signRefreshToken, verifyToken } from '../../utils/jwt.ts';
+import { getErrorMessage } from '../../utils/error.ts';
+import type { AuthUser, UserRow } from '../../types/models.ts';
 
 const Router: ExpressRouter = express.Router();
 

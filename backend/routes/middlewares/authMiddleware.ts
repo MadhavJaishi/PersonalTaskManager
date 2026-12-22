@@ -1,8 +1,8 @@
 import type { NextFunction, Request, Response } from 'express';
 import type { CookieOptions } from 'express';
-import supabase from '../../utils/supabase.js';
-import { signAccessToken, verifyToken } from '../../utils/jwt.js';
-import type { AuthUser } from '../../types/models.js';
+import supabase from '../../utils/supabase.ts';
+import { signAccessToken, verifyToken } from '../../utils/jwt.ts';
+import type { AuthUser } from '../../types/models.ts';
 
 const getCookieOptions = (maxAge: number): CookieOptions => ({
   httpOnly: true,

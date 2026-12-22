@@ -1,7 +1,7 @@
 import axios from 'axios';
 import express, { type Request, type Response, type Router as ExpressRouter } from 'express';
-import { getErrorMessage } from '../../utils/error.js';
-import type { Quote } from '../../types/models.js';
+import { getErrorMessage } from '../../utils/error.ts';
+import type { Quote } from '../../types/models.ts';
 
 const Router: ExpressRouter = express.Router();
 

@@ -2,13 +2,13 @@ import express, { type Express } from 'express';
 import cors from 'cors';
 import dotenv from 'dotenv';
 import cookieParser from 'cookie-parser';
-import authRouter from '../routes/auth/auth.js';
-import taskRouter from '../routes/taskManager/tasks.js';
-import timelogRouter from '../routes/taskManager/timelogs.js';
-import reflectionRouter from '../routes/taskManager/reflections.js';
-import quoteRouter from '../routes/quotes/quotes.js';
-import credentialRouter from '../routes/passwordManager/credentials.js';
-import { authMiddleware } from '../routes/middlewares/authMiddleware.js';
+import authRouter from '../routes/auth/auth.ts';
+import taskRouter from '../routes/taskManager/tasks.ts';
+import timelogRouter from '../routes/taskManager/timelogs.ts';
+import reflectionRouter from '../routes/taskManager/reflections.ts';
+import quoteRouter from '../routes/quotes/quotes.ts';
+import credentialRouter from '../routes/passwordManager/credentials.ts';
+import { authMiddleware } from '../routes/middlewares/authMiddleware.ts';
 
 dotenv.config();
 

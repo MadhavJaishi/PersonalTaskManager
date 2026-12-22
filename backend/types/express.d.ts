@@ -1,4 +1,4 @@
-import type { AuthUser } from './models.js';
+import type { AuthUser } from './models.ts';
 
 declare global {
   namespace Express {

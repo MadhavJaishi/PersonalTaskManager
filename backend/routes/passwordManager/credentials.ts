@@ -1,7 +1,7 @@
 import express, { type Request, type Response, type Router as ExpressRouter } from 'express';
-import supabase from '../../utils/supabase.js';
-import { getErrorMessage } from '../../utils/error.js';
-import type { CredentialRow } from '../../types/models.js';
+import supabase from '../../utils/supabase.ts';
+import { getErrorMessage } from '../../utils/error.ts';
+import type { CredentialRow } from '../../types/models.ts';
 
 const Router: ExpressRouter = express.Router();
 

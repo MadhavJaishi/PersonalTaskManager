@@ -61,7 +61,7 @@ export const sendOtpEmail = async ({
     ? 'complete your ClearTrack account registration'
     : 'sign in to your ClearTrack account';
 
-  await transporter.sendMail({
+  const info = await transporter.sendMail({
     from: `"ClearTrack" <${from}>`,
     to,
     subject: `${otp} is your ClearTrack verification code`,
@@ -84,4 +84,17 @@ export const sendOtpEmail = async ({
       </div>
     `,
   });
+
+  console.log('[mailer] OTP email dispatched:', {
+    to,
+    from,
+    messageId: info.messageId,
+    accepted: info.accepted,
+    rejected: info.rejected,
+    response: info.response,
+  });
+
+  if (info.rejected && info.rejected.length > 0 && (!info.accepted || info.accepted.length === 0)) {
+    throw new Error(`Email was rejected by SMTP server: ${info.response}`);
+  }
 };
