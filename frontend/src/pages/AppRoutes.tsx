@@ -1,5 +1,6 @@
 import { Routes, Route, Navigate } from 'react-router-dom';
 import Signin from './SignIn/Signin';
+import SignUp from './SignUp/SignUp';
 import Dashboard from './Dashboard/Dashboard';
 import Calendar from './Calendar/Calendar';
 import Analytics from './Analytics/Analytics';
@@ -16,6 +17,8 @@ export default function AppRoutes() {
         return (
             <Routes>
                 <Route path="/login" element={<Signin />} />
+                <Route path="/signin" element={<Signin />} />
+                <Route path="/signup" element={<SignUp />} />
                 <Route path="*" element={<Navigate to="/login" replace />} />
             </Routes>
         );

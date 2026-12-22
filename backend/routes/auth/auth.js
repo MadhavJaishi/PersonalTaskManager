@@ -2,15 +2,35 @@ import supabase from '../../utils/supabase.js'
 import express from 'express'
 const Router = express.Router()
 
-// Step 1: Send OTP (login or signup depending on shouldCreateUser)
+// Step 1: Send OTP (supports email or username identifier)
 Router.post('/send-otp', async (req, res) => {
-  const { email } = req.body
-  const { data, error } = await supabase.auth.signInWithOtp({
-    email,
+  const { email, identifier } = req.body
+  const rawInput = (identifier || email || '').trim()
+
+  if (!rawInput) {
+    return res.status(400).json({ error: 'Please enter your username or email.' })
+  }
+
+  let targetEmail = rawInput
+  if (!rawInput.includes('@')) {
+    const { data: dbUser, error: lookupError } = await supabase
+      .from('users')
+      .select('email')
+      .eq('username', rawInput)
+      .single()
+
+    if (lookupError || !dbUser?.email) {
+      return res.status(404).json({ error: 'No account found with that username.' })
+    }
+    targetEmail = dbUser.email
+  }
+
+  const { error } = await supabase.auth.signInWithOtp({
+    email: targetEmail,
     options: { shouldCreateUser: true },
   })
   if (error) return res.status(400).json({ error: error.message })
-  res.json({ ok: true })
+  res.json({ ok: true, email: targetEmail })
 })
 
 // Step 2: Verify OTP and forward session

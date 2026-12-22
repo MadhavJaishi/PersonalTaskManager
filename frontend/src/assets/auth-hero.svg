@@ -1,0 +1,112 @@
+<svg width="800" height="900" viewBox="0 0 800 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="800" y2="900" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070C1A"/>
+      <stop offset="50%" stop-color="#0B1328"/>
+      <stop offset="100%" stop-color="#091020"/>
+    </linearGradient>
+    <radialGradient id="glowBlue" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(260 280) rotate(45) scale(360)">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.38"/>
+      <stop offset="60%" stop-color="#1D4ED8" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#0B1328" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowIndigo" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(560 620) rotate(135) scale(320)">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#091020" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cardGlass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E293B" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="cardBorder" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#60A5FA" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#334155" stop-opacity="0.2"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="1" stroke-opacity="0.45"/>
+    </pattern>
+  </defs>
+
+  <!-- Base & Grid -->
+  <rect width="800" height="900" fill="url(#bgGrad)"/>
+  <rect width="800" height="900" fill="url(#grid)"/>
+  <rect width="800" height="900" fill="url(#glowBlue)"/>
+  <rect width="800" height="900" fill="url(#glowIndigo)"/>
+
+  <!-- Decorative Orbit Rings -->
+  <circle cx="400" cy="430" r="270" stroke="#1E3A8A" stroke-opacity="0.28" stroke-width="1" stroke-dasharray="6 8"/>
+  <circle cx="400" cy="430" r="195" stroke="#3B82F6" stroke-opacity="0.18" stroke-width="1"/>
+
+  <!-- Main Center Dashboard Card -->
+  <g transform="translate(130, 210)">
+    <rect width="540" height="320" rx="24" fill="url(#cardGlass)" stroke="url(#cardBorder)" stroke-width="1.5"/>
+    <!-- Window Dots -->
+    <circle cx="28" cy="26" r="5" fill="#475569"/>
+    <circle cx="46" cy="26" r="5" fill="#475569"/>
+    <circle cx="64" cy="26" r="5" fill="#475569"/>
+    <rect x="420" y="18" width="92" height="16" rx="8" fill="#1E3A8A" fill-opacity="0.6"/>
+    <circle cx="434" cy="26" r="4" fill="#3B82F6"/>
+
+    <!-- Divider -->
+    <line x1="24" y1="50" x2="516" y2="50" stroke="#334155" stroke-opacity="0.5" stroke-width="1"/>
+
+    <!-- Task Row 1 (Completed) -->
+    <rect x="28" y="72" width="320" height="58" rx="14" fill="#0F172A" fill-opacity="0.7" stroke="#1E293B" stroke-width="1"/>
+    <rect x="44" y="89" width="24" height="24" rx="7" fill="#10B981" fill-opacity="0.2" stroke="#10B981" stroke-width="1.5"/>
+    <path d="M51 101L55 105L62 97" stroke="#34D399" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="82" y="92" width="160" height="8" rx="4" fill="#E2E8F0" fill-opacity="0.85"/>
+    <rect x="82" y="106" width="96" height="6" rx="3" fill="#64748B" fill-opacity="0.7"/>
+    <rect x="286" y="91" width="46" height="20" rx="10" fill="#10B981" fill-opacity="0.16"/>
+
+    <!-- Task Row 2 (Active) -->
+    <rect x="28" y="144" width="320" height="58" rx="14" fill="#1E293B" fill-opacity="0.75" stroke="#3B82F6" stroke-opacity="0.55" stroke-width="1.2"/>
+    <rect x="44" y="161" width="24" height="24" rx="7" fill="#2563EB" fill-opacity="0.25" stroke="#3B82F6" stroke-width="1.5"/>
+    <circle cx="56" cy="173" r="4" fill="#60A5FA"/>
+    <rect x="82" y="164" width="184" height="8" rx="4" fill="#F8FAFC"/>
+    <rect x="82" y="178" width="118" height="6" rx="3" fill="#94A3B8" fill-opacity="0.75"/>
+    <rect x="286" y="163" width="46" height="20" rx="10" fill="#2563EB" fill-opacity="0.28"/>
+
+    <!-- Task Row 3 (Pending) -->
+    <rect x="28" y="216" width="320" height="58" rx="14" fill="#0F172A" fill-opacity="0.7" stroke="#1E293B" stroke-width="1"/>
+    <rect x="44" y="233" width="24" height="24" rx="7" stroke="#475569" stroke-width="1.5"/>
+    <rect x="82" y="236" width="142" height="8" rx="4" fill="#CBD5E1" fill-opacity="0.7"/>
+    <rect x="82" y="250" width="84" height="6" rx="3" fill="#475569" fill-opacity="0.8"/>
+    <rect x="286" y="235" width="46" height="20" rx="10" fill="#6366F1" fill-opacity="0.2"/>
+
+    <!-- Right Progress Ring Widget -->
+    <rect x="368" y="72" width="144" height="202" rx="16" fill="#0F172A" fill-opacity="0.75" stroke="#1E293B" stroke-width="1"/>
+    <circle cx="440" cy="150" r="44" stroke="#1E293B" stroke-width="8"/>
+    <circle cx="440" cy="150" r="44" stroke="url(#accentGrad)" stroke-width="8" stroke-linecap="round" stroke-dasharray="215 276" transform="rotate(-90 440 150)"/>
+    <circle cx="440" cy="150" r="6" fill="#60A5FA"/>
+    <rect x="404" y="216" width="72" height="8" rx="4" fill="#CBD5E1" fill-opacity="0.75"/>
+    <rect x="416" y="232" width="48" height="6" rx="3" fill="#475569"/>
+  </g>
+
+  <!-- Floating Mini Analytics Card (Bottom Left) -->
+  <g transform="translate(88, 485)">
+    <rect width="230" height="128" rx="20" fill="#0F172A" fill-opacity="0.88" stroke="#3B82F6" stroke-opacity="0.4" stroke-width="1.2"/>
+    <rect x="20" y="22" width="84" height="8" rx="4" fill="#94A3B8" fill-opacity="0.7"/>
+    <rect x="20" y="38" width="52" height="12" rx="6" fill="#F8FAFC"/>
+    <!-- Mini Bars -->
+    <rect x="24" y="82" width="16" height="24" rx="4" fill="#1E3A8A"/>
+    <rect x="50" y="68" width="16" height="38" rx="4" fill="#1D4ED8"/>
+    <rect x="76" y="74" width="16" height="32" rx="4" fill="#2563EB"/>
+    <rect x="102" y="56" width="16" height="50" rx="4" fill="#3B82F6"/>
+    <rect x="128" y="64" width="16" height="42" rx="4" fill="#60A5FA"/>
+    <rect x="154" y="48" width="16" height="58" rx="4" fill="url(#accentGrad)"/>
+    <rect x="180" y="70" width="16" height="36" rx="4" fill="#3B82F6" fill-opacity="0.65"/>
+  </g>
+
+  <!-- Floating Security / Focus Pill (Top Right) -->
+  <g transform="translate(470, 150)">
+    <rect width="230" height="82" rx="18" fill="#0F172A" fill-opacity="0.9" stroke="#6366F1" stroke-opacity="0.45" stroke-width="1.2"/>
+    <circle cx="38" cy="41" r="18" fill="#2563EB" fill-opacity="0.2" stroke="#3B82F6" stroke-width="1.5"/>
+    <path d="M38 32L45 35V41C45 45.5 42 49.2 38 50.5C34 49.2 31 45.5 31 41V35L38 32Z" stroke="#60A5FA" stroke-width="1.8" stroke-linejoin="round"/>
+    <rect x="70" y="29" width="118" height="8" rx="4" fill="#F1F5F9"/>
+    <rect x="70" y="45" width="84" height="6" rx="3" fill="#64748B"/>
+  </g>
+</svg>
