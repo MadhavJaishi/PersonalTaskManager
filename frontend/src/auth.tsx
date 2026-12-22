@@ -1,4 +1,5 @@
 import { createContext, useContext, useState, useEffect, ReactNode } from 'react';
+import axios from 'axios';
 import { api } from './api-config/api';
 
 interface AuthContextType {
@@ -26,10 +27,17 @@ export const AuthProvider = ({ children }: { children: ReactNode }) => {
                     localStorage.setItem('user', JSON.stringify(response.data.user));
                     localStorage.setItem('checkToken', 'true');
                     setIsLoggedIn(true);
+                } else {
+                    localStorage.removeItem('checkToken');
+                    localStorage.removeItem('user');
+                    setIsLoggedIn(false);
                 }
             } catch (err) {
-                // Keep local session if stored user exists
-                if (!localStorage.getItem('user')) {
+                if (axios.isAxiosError(err) && err.response?.status === 401) {
+                    localStorage.removeItem('checkToken');
+                    localStorage.removeItem('user');
+                    setIsLoggedIn(false);
+                } else if (!localStorage.getItem('user')) {
                     setIsLoggedIn(false);
                 }
             }
@@ -45,7 +53,7 @@ export const AuthProvider = ({ children }: { children: ReactNode }) => {
     const logout = async () => {
         try {
             await api.post('/auth/logout');
-        } catch (e) {
+        } catch {
             // ignore network logout errors
         }
         localStorage.removeItem('checkToken');
@@ -60,4 +68,5 @@ export const AuthProvider = ({ children }: { children: ReactNode }) => {
     );
 };
 
+// eslint-disable-next-line react-refresh/only-export-components
 export const useAuth = () => useContext(AuthContext);

@@ -1,27 +1,27 @@
 <svg width="800" height="900" viewBox="0 0 800 900" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="bgCal" x1="0" y1="0" x2="800" y2="900" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#070C1A"/>
-      <stop offset="100%" stop-color="#0B1328"/>
+    <linearGradient id="bgCalLight" x1="0" y1="0" x2="800" y2="900" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#EFF6FF"/>
     </linearGradient>
-    <radialGradient id="glowCal" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(260 400) rotate(45) scale(360)">
-      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.3"/>
-      <stop offset="100%" stop-color="#0B1328" stop-opacity="0"/>
+    <radialGradient id="glowCalLight" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(260 400) rotate(45) scale(360)">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#EFF6FF" stop-opacity="0"/>
     </radialGradient>
-    <pattern id="gridCal" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="1" stroke-opacity="0.4"/>
+    <pattern id="gridCalLight" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#CBD5E1" stroke-width="1" stroke-opacity="0.45"/>
     </pattern>
   </defs>
 
-  <rect width="800" height="900" fill="url(#bgCal)"/>
-  <rect width="800" height="900" fill="url(#gridCal)"/>
-  <rect width="800" height="900" fill="url(#glowCal)"/>
+  <rect width="800" height="900" fill="url(#bgCalLight)"/>
+  <rect width="800" height="900" fill="url(#gridCalLight)"/>
+  <rect width="800" height="900" fill="url(#glowCalLight)"/>
 
   <!-- Calendar Card -->
   <g transform="translate(80, 140)">
-    <rect width="640" height="290" rx="22" fill="#0F172A" fill-opacity="0.92" stroke="#334155" stroke-width="1.2"/>
-    <text x="28" y="42" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="18" font-weight="700">December 2026</text>
-    <rect x="492" y="20" width="120" height="30" rx="10" fill="#2563EB"/>
+    <rect width="640" height="290" rx="22" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+    <text x="28" y="42" fill="#0F172A" font-family="system-ui, sans-serif" font-size="18" font-weight="700">December 2026</text>
+    <rect x="492" y="20" width="120" height="30" rx="10" fill="#4F46E5"/>
     <text x="512" y="39" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="12" font-weight="600">+ Today Note</text>
 
     <!-- Day Headers -->
@@ -34,54 +34,54 @@
     <text x="580" y="80" fill="#64748B" font-family="system-ui, sans-serif" font-size="11" font-weight="700">SAT</text>
 
     <!-- Week Row -->
-    <rect x="28" y="98" width="78" height="74" rx="12" fill="#1E293B" fill-opacity="0.55" stroke="#334155"/>
-    <text x="60" y="122" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="13">20</text>
+    <rect x="28" y="98" width="78" height="74" rx="12" fill="#F8FAFC" stroke="#E2E8F0"/>
+    <text x="60" y="122" fill="#334155" font-family="system-ui, sans-serif" font-size="13">20</text>
 
-    <rect x="116" y="98" width="78" height="74" rx="12" fill="#1E293B" fill-opacity="0.55" stroke="#334155"/>
-    <text x="148" y="122" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="13">21</text>
-    <rect x="126" y="138" width="58" height="18" rx="6" fill="#2563EB" fill-opacity="0.25"/>
-    <text x="134" y="151" fill="#93C5FD" font-family="system-ui, sans-serif" font-size="10">Sprint</text>
+    <rect x="116" y="98" width="78" height="74" rx="12" fill="#F8FAFC" stroke="#E2E8F0"/>
+    <text x="148" y="122" fill="#334155" font-family="system-ui, sans-serif" font-size="13">21</text>
+    <rect x="126" y="138" width="58" height="18" rx="6" fill="#DBEAFE"/>
+    <text x="134" y="151" fill="#1D4ED8" font-family="system-ui, sans-serif" font-size="10" font-weight="600">Sprint</text>
 
     <!-- Active Today Cell (22) -->
-    <rect x="204" y="98" width="78" height="74" rx="12" fill="#2563EB" fill-opacity="0.3" stroke="#3B82F6" stroke-width="1.8"/>
-    <text x="235" y="122" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="13" font-weight="700">22</text>
-    <rect x="212" y="138" width="62" height="18" rx="6" fill="#3B82F6"/>
+    <rect x="204" y="98" width="78" height="74" rx="12" fill="#EEF2FF" stroke="#6366F1" stroke-width="1.8"/>
+    <text x="235" y="122" fill="#3730A3" font-family="system-ui, sans-serif" font-size="13" font-weight="700">22</text>
+    <rect x="212" y="138" width="62" height="18" rx="6" fill="#4F46E5"/>
     <text x="220" y="151" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="10" font-weight="600">2 Notes</text>
 
-    <rect x="292" y="98" width="78" height="74" rx="12" fill="#1E293B" fill-opacity="0.55" stroke="#334155"/>
-    <text x="323" y="122" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="13">23</text>
+    <rect x="292" y="98" width="78" height="74" rx="12" fill="#F8FAFC" stroke="#E2E8F0"/>
+    <text x="323" y="122" fill="#334155" font-family="system-ui, sans-serif" font-size="13">23</text>
 
-    <rect x="380" y="98" width="78" height="74" rx="12" fill="#1E293B" fill-opacity="0.55" stroke="#334155"/>
-    <text x="411" y="122" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="13">24</text>
-    <rect x="390" y="138" width="58" height="18" rx="6" fill="#10B981" fill-opacity="0.22"/>
-    <text x="398" y="151" fill="#34D399" font-family="system-ui, sans-serif" font-size="10">Demo</text>
+    <rect x="380" y="98" width="78" height="74" rx="12" fill="#F8FAFC" stroke="#E2E8F0"/>
+    <text x="411" y="122" fill="#334155" font-family="system-ui, sans-serif" font-size="13">24</text>
+    <rect x="390" y="138" width="58" height="18" rx="6" fill="#ECFDF5"/>
+    <text x="398" y="151" fill="#059669" font-family="system-ui, sans-serif" font-size="10" font-weight="600">Demo</text>
 
-    <rect x="468" y="98" width="78" height="74" rx="12" fill="#1E293B" fill-opacity="0.55" stroke="#334155"/>
-    <text x="499" y="122" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="13">25</text>
+    <rect x="468" y="98" width="78" height="74" rx="12" fill="#F8FAFC" stroke="#E2E8F0"/>
+    <text x="499" y="122" fill="#334155" font-family="system-ui, sans-serif" font-size="13">25</text>
 
-    <rect x="556" y="98" width="78" height="74" rx="12" fill="#1E293B" fill-opacity="0.55" stroke="#334155"/>
-    <text x="587" y="122" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="13">26</text>
+    <rect x="556" y="98" width="78" height="74" rx="12" fill="#F8FAFC" stroke="#E2E8F0"/>
+    <text x="587" y="122" fill="#334155" font-family="system-ui, sans-serif" font-size="13">26</text>
 
     <!-- Second Row Preview -->
-    <rect x="28" y="186" width="588" height="76" rx="14" fill="#1E293B" fill-opacity="0.4" stroke="#1E293B"/>
-    <text x="46" y="218" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="12" font-weight="600">Dec 22 • Release v2.4 to production &amp; verify OTP flow</text>
+    <rect x="28" y="186" width="588" height="76" rx="14" fill="#F8FAFC" stroke="#E2E8F0"/>
+    <text x="46" y="218" fill="#334155" font-family="system-ui, sans-serif" font-size="12" font-weight="600">Dec 22 • Release v2.4 to production &amp; verify OTP flow</text>
     <text x="46" y="242" fill="#64748B" font-family="system-ui, sans-serif" font-size="12">Dec 24 • Year-end productivity retrospective</text>
   </g>
 
   <!-- Month Goals Card -->
   <g transform="translate(80, 452)">
-    <rect width="640" height="165" rx="20" fill="#0F172A" fill-opacity="0.92" stroke="#10B981" stroke-opacity="0.35" stroke-width="1.2"/>
-    <text x="26" y="38" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Month Goals (December 2026)</text>
-    <rect x="530" y="20" width="84" height="24" rx="12" fill="#10B981" fill-opacity="0.18"/>
-    <text x="548" y="36" fill="#34D399" font-family="system-ui, sans-serif" font-size="11" font-weight="700">3 Goals</text>
+    <rect width="640" height="165" rx="20" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+    <text x="26" y="38" fill="#0F172A" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Month Goals (December 2026)</text>
+    <rect x="530" y="20" width="84" height="24" rx="12" fill="#ECFDF5"/>
+    <text x="548" y="36" fill="#059669" font-family="system-ui, sans-serif" font-size="11" font-weight="700">3 Goals</text>
 
     <circle cx="36" cy="76" r="7" fill="#10B981"/>
-    <text x="54" y="80" fill="#E2E8F0" font-family="system-ui, sans-serif" font-size="13">Maintain 80%+ daily task completion streak</text>
+    <text x="54" y="80" fill="#334155" font-family="system-ui, sans-serif" font-size="13">Maintain 80%+ daily task completion streak</text>
 
     <circle cx="36" cy="108" r="7" fill="#10B981"/>
-    <text x="54" y="112" fill="#E2E8F0" font-family="system-ui, sans-serif" font-size="13">Complete 20 hours of deep-focus work sessions</text>
+    <text x="54" y="112" fill="#334155" font-family="system-ui, sans-serif" font-size="13">Complete 20 hours of deep-focus work sessions</text>
 
     <circle cx="36" cy="140" r="7" fill="#10B981"/>
-    <text x="54" y="144" fill="#E2E8F0" font-family="system-ui, sans-serif" font-size="13">Audit &amp; rotate saved workspace credentials</text>
+    <text x="54" y="144" fill="#334155" font-family="system-ui, sans-serif" font-size="13">Audit &amp; rotate saved workspace credentials</text>
   </g>
 </svg>

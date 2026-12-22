@@ -1,86 +1,86 @@
 <svg width="800" height="900" viewBox="0 0 800 900" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="bgAna" x1="0" y1="0" x2="800" y2="900" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#070C1A"/>
-      <stop offset="100%" stop-color="#0A1226"/>
+    <linearGradient id="bgAnaLight" x1="0" y1="0" x2="800" y2="900" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#EEF2FF"/>
     </linearGradient>
-    <radialGradient id="glowAna" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(520 260) rotate(135) scale(360)">
-      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.32"/>
-      <stop offset="100%" stop-color="#0A1226" stop-opacity="0"/>
+    <radialGradient id="glowAnaLight" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(520 260) rotate(135) scale(360)">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#EEF2FF" stop-opacity="0"/>
     </radialGradient>
-    <pattern id="gridAna" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="1" stroke-opacity="0.4"/>
+    <pattern id="gridAnaLight" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#CBD5E1" stroke-width="1" stroke-opacity="0.45"/>
     </pattern>
   </defs>
 
-  <rect width="800" height="900" fill="url(#bgAna)"/>
-  <rect width="800" height="900" fill="url(#gridAna)"/>
-  <rect width="800" height="900" fill="url(#glowAna)"/>
+  <rect width="800" height="900" fill="url(#bgAnaLight)"/>
+  <rect width="800" height="900" fill="url(#gridAnaLight)"/>
+  <rect width="800" height="900" fill="url(#glowAnaLight)"/>
 
   <!-- Header -->
-  <text x="80" y="155" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="22" font-weight="700">Productivity Analytics</text>
-  <text x="80" y="178" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="13">Real-time insights based on your task performance</text>
+  <text x="80" y="155" fill="#0F172A" font-family="system-ui, sans-serif" font-size="22" font-weight="700">Productivity Analytics</text>
+  <text x="80" y="178" fill="#64748B" font-family="system-ui, sans-serif" font-size="13">Real-time insights based on your task performance</text>
 
   <!-- 4 KPI Cards -->
   <g transform="translate(80, 200)">
-    <rect width="148" height="96" rx="16" fill="#0F172A" fill-opacity="0.92" stroke="#334155" stroke-width="1.2"/>
-    <text x="18" y="34" fill="#60A5FA" font-family="system-ui, sans-serif" font-size="11" font-weight="700">TOTAL TASKS</text>
-    <text x="18" y="70" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="28" font-weight="700">24</text>
+    <rect width="148" height="96" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+    <text x="18" y="34" fill="#2563EB" font-family="system-ui, sans-serif" font-size="11" font-weight="700">TOTAL TASKS</text>
+    <text x="18" y="70" fill="#0F172A" font-family="system-ui, sans-serif" font-size="28" font-weight="700">24</text>
   </g>
   <g transform="translate(244, 200)">
-    <rect width="148" height="96" rx="16" fill="#0F172A" fill-opacity="0.92" stroke="#334155" stroke-width="1.2"/>
-    <text x="18" y="34" fill="#34D399" font-family="system-ui, sans-serif" font-size="11" font-weight="700">COMPLETED</text>
-    <text x="18" y="70" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="28" font-weight="700">18</text>
+    <rect width="148" height="96" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+    <text x="18" y="34" fill="#059669" font-family="system-ui, sans-serif" font-size="11" font-weight="700">COMPLETED</text>
+    <text x="18" y="70" fill="#0F172A" font-family="system-ui, sans-serif" font-size="28" font-weight="700">18</text>
   </g>
   <g transform="translate(408, 200)">
-    <rect width="148" height="96" rx="16" fill="#0F172A" fill-opacity="0.92" stroke="#334155" stroke-width="1.2"/>
-    <text x="18" y="34" fill="#FBBF24" font-family="system-ui, sans-serif" font-size="11" font-weight="700">TIME SPENT</text>
-    <text x="18" y="70" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="28" font-weight="700">340m</text>
+    <rect width="148" height="96" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+    <text x="18" y="34" fill="#D97706" font-family="system-ui, sans-serif" font-size="11" font-weight="700">TIME SPENT</text>
+    <text x="18" y="70" fill="#0F172A" font-family="system-ui, sans-serif" font-size="28" font-weight="700">340m</text>
   </g>
   <g transform="translate(572, 200)">
-    <rect width="148" height="96" rx="16" fill="#0F172A" fill-opacity="0.92" stroke="#334155" stroke-width="1.2"/>
-    <text x="18" y="34" fill="#A78BFA" font-family="system-ui, sans-serif" font-size="11" font-weight="700">COMPLETION</text>
-    <text x="18" y="70" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="28" font-weight="700">75%</text>
+    <rect width="148" height="96" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+    <text x="18" y="34" fill="#7C3AED" font-family="system-ui, sans-serif" font-size="11" font-weight="700">COMPLETION</text>
+    <text x="18" y="70" fill="#0F172A" font-family="system-ui, sans-serif" font-size="28" font-weight="700">75%</text>
   </g>
 
   <!-- Priority Breakdown & Weekly Chart -->
   <g transform="translate(80, 320)">
-    <rect width="310" height="290" rx="20" fill="#0F172A" fill-opacity="0.92" stroke="#334155" stroke-width="1.2"/>
-    <text x="24" y="38" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Priority Breakdown</text>
+    <rect width="310" height="290" rx="20" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+    <text x="24" y="38" fill="#0F172A" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Priority Breakdown</text>
 
-    <text x="24" y="78" fill="#F87171" font-family="system-ui, sans-serif" font-size="12" font-weight="600">P3 High Priority (6)</text>
-    <rect x="24" y="88" width="262" height="10" rx="5" fill="#1E293B"/>
+    <text x="24" y="78" fill="#DC2626" font-family="system-ui, sans-serif" font-size="12" font-weight="600">P3 High Priority (6)</text>
+    <rect x="24" y="88" width="262" height="10" rx="5" fill="#F1F5F9"/>
     <rect x="24" y="88" width="165" height="10" rx="5" fill="#EF4444"/>
 
-    <text x="24" y="132" fill="#FBBF24" font-family="system-ui, sans-serif" font-size="12" font-weight="600">P2 Medium Priority (9)</text>
-    <rect x="24" y="142" width="262" height="10" rx="5" fill="#1E293B"/>
+    <text x="24" y="132" fill="#D97706" font-family="system-ui, sans-serif" font-size="12" font-weight="600">P2 Medium Priority (9)</text>
+    <rect x="24" y="142" width="262" height="10" rx="5" fill="#F1F5F9"/>
     <rect x="24" y="142" width="215" height="10" rx="5" fill="#F59E0B"/>
 
-    <text x="24" y="186" fill="#60A5FA" font-family="system-ui, sans-serif" font-size="12" font-weight="600">P1 Low Priority (5)</text>
-    <rect x="24" y="196" width="262" height="10" rx="5" fill="#1E293B"/>
+    <text x="24" y="186" fill="#2563EB" font-family="system-ui, sans-serif" font-size="12" font-weight="600">P1 Low Priority (5)</text>
+    <rect x="24" y="196" width="262" height="10" rx="5" fill="#F1F5F9"/>
     <rect x="24" y="196" width="130" height="10" rx="5" fill="#3B82F6"/>
 
-    <text x="24" y="240" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="12" font-weight="600">P0 Normal (4)</text>
-    <rect x="24" y="250" width="262" height="10" rx="5" fill="#1E293B"/>
-    <rect x="24" y="250" width="102" height="10" rx="5" fill="#64748B"/>
+    <text x="24" y="240" fill="#64748B" font-family="system-ui, sans-serif" font-size="12" font-weight="600">P0 Normal (4)</text>
+    <rect x="24" y="250" width="262" height="10" rx="5" fill="#F1F5F9"/>
+    <rect x="24" y="250" width="102" height="10" rx="5" fill="#94A3B8"/>
   </g>
 
   <g transform="translate(410, 320)">
-    <rect width="310" height="290" rx="20" fill="#0F172A" fill-opacity="0.92" stroke="#3B82F6" stroke-opacity="0.35" stroke-width="1.2"/>
-    <text x="24" y="38" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Weekly Focus Minutes</text>
-    <rect x="34" y="170" width="24" height="70" rx="6" fill="#1E3A8A"/>
-    <rect x="72" y="135" width="24" height="105" rx="6" fill="#1D4ED8"/>
-    <rect x="110" y="150" width="24" height="90" rx="6" fill="#2563EB"/>
+    <rect width="310" height="290" rx="20" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+    <text x="24" y="38" fill="#0F172A" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Weekly Focus Minutes</text>
+    <rect x="34" y="170" width="24" height="70" rx="6" fill="#DBEAFE"/>
+    <rect x="72" y="135" width="24" height="105" rx="6" fill="#93C5FD"/>
+    <rect x="110" y="150" width="24" height="90" rx="6" fill="#60A5FA"/>
     <rect x="148" y="95" width="24" height="145" rx="6" fill="#3B82F6"/>
-    <rect x="186" y="118" width="24" height="122" rx="6" fill="#60A5FA"/>
-    <rect x="224" y="82" width="24" height="158" rx="6" fill="#6366F1"/>
-    <rect x="262" y="142" width="24" height="98" rx="6" fill="#3B82F6" fill-opacity="0.7"/>
+    <rect x="186" y="118" width="24" height="122" rx="6" fill="#2563EB"/>
+    <rect x="224" y="82" width="24" height="158" rx="6" fill="#4F46E5"/>
+    <rect x="262" y="142" width="24" height="98" rx="6" fill="#60A5FA"/>
     <text x="38" y="262" fill="#64748B" font-family="system-ui, sans-serif" font-size="11">M</text>
     <text x="77" y="262" fill="#64748B" font-family="system-ui, sans-serif" font-size="11">T</text>
     <text x="114" y="262" fill="#64748B" font-family="system-ui, sans-serif" font-size="11">W</text>
     <text x="153" y="262" fill="#64748B" font-family="system-ui, sans-serif" font-size="11">T</text>
     <text x="192" y="262" fill="#64748B" font-family="system-ui, sans-serif" font-size="11">F</text>
-    <text x="230" y="262" fill="#93C5FD" font-family="system-ui, sans-serif" font-size="11" font-weight="700">S</text>
+    <text x="230" y="262" fill="#4F46E5" font-family="system-ui, sans-serif" font-size="11" font-weight="700">S</text>
     <text x="268" y="262" fill="#64748B" font-family="system-ui, sans-serif" font-size="11">S</text>
   </g>
 </svg>
